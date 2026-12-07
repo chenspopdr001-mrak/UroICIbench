@@ -1,0 +1,38 @@
+template:
+  bootstrap: 5
+  bootswatch: flatly
+
+navbar:
+  structure:
+    left: [intro, reference]
+    right: [search]
+
+reference:
+  - title: "Module 1: Cohort Ingestion & Harmonization"
+    contents:
+      - list_uro_cohorts
+      - load_uro_cohort
+      - import_trial_cohort
+      - decode_event
+  - title: "Module 2: Multi-Algorithm Signature Scoring"
+    contents:
+      - list_uro_signatures
+      - score_signatures
+  - title: "Module 3: Benchmarking & Interaction Engine"
+    contents:
+      - eval_response_auc
+      - eval_treatment_interaction
+      - eval_random_control
+      - benchmark_table
+      - pool_trial_pfs
+      - eval_stratified_survival
+  - title: "Module 4: Publication-Ready Visualization"
+    contents:
+      - plot_interaction_forest
+      - plot_benchmark_heatmap
+      - plot_decision_matrix
+  - title: "Bundled Datasets"
+    contents:
+      - uro_signatures
+      - uro_signature_catalog
+      - uro_mini_cohort

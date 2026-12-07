@@ -1,0 +1,9 @@
+trial,endpoint,arm,n,events,censored,source_field,event_code,censor_code
+IMmotion150,PFS,ICI_Mono,86,51,35,PFS_STATUS,1:Progressed,0:Not_Progressed
+IMmotion150,PFS,Targeted,89,55,34,PFS_STATUS,1:Progressed,0:Not_Progressed
+IMmotion150,PFS,ICI_Combo,88,58,30,PFS_STATUS,1:Progressed,0:Not_Progressed
+JAVELIN101,PFS,ICI_Combo,354,157,197,PFS_P_CNSR,0,1
+JAVELIN101,PFS,Targeted,372,201,171,PFS_P_CNSR,0,1
+CheckMate025,OS,ICI_Mono,120,83,37,OS_CNSR,1,0
+CheckMate025,OS,Targeted,130,108,22,OS_CNSR,1,0
+IMvigor210,OS,ICI_Mono,347,231,116,OS_STATUS,1:DECEASED,0:LIVING

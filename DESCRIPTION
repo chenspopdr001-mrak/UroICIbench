@@ -1,0 +1,42 @@
+Package: UroICIbench
+Title: Standardized Benchmarking of Treatment-Specific Transcriptomic Signatures in Urological Cancers
+Version: 0.2.2
+Authors@R: 
+    c(person("UroICIbench", "Team", role = "aut"),
+      person("Qiang", "Chen", email = "ndyfy09658@ncu.edu.cn", role = "cre",
+             comment = c(ORCID = "0009-0006-1386-2330")))
+Description: A standardized benchmarking framework for evaluating
+    treatment-specific transcriptomic signatures across immune checkpoint inhibitor
+    (ICI) monotherapy, ICI plus anti-VEGF/TKI combination therapy, and targeted
+    monotherapy in clear cell renal cell carcinoma (ccRCC) and urothelial bladder
+    cancer (BLCA). Supports harmonized cohort ingestion (including compliant local
+    adapters for EGA/dbGaP controlled trials), multi-algorithm signature scoring
+    (z-score, ssGSEA, singscore, GSVA), Cox treatment-by-biomarker interaction
+    testing, length-matched random gene-set permutation controls, and
+    publication-ready visualization.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1.0)
+Imports:
+    ggplot2,
+    pROC,
+    rlang,
+    stats,
+    survival,
+    utils
+Suggests:
+    GSVA,
+    singscore,
+    jsonlite,
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+LazyData: true
+Config/roxygen2/version: 8.0.0
+X-Study-First-Authors: Xin Liu and Kun Liu (equal contribution)
+X-Study-Correspondence: Wei Liu and Qiang Chen; primary contact: Qiang Chen
+X-Study-Funding: Foundation of Jiangxi Provincial Key Laboratory of Urinary System Diseases [2024SSY06111]
+X-Study-Byline: Xin Liu, Kun Liu, Wei Liu, Qiang Chen

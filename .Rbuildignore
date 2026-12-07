@@ -1,0 +1,8 @@
+^data-raw$
+^_pkgdown\.yml$
+^docs$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$
+
+^\.zenodo\.json$

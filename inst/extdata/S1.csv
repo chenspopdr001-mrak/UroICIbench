@@ -1,0 +1,9 @@
+cohort_id,cancer,access_type,source,n_samples_harmonized,n_genes,expr_scale,sig_gene_coverage_pct,arms_breakdown,n_os_valid,n_pfs_valid,n_resp_valid,status
+IMmotion150,ccRCC,open_direct,cBioPortal iAtlas (rcc_iatlas_immotion150_2018),263,59409,already_log_scale,99.79,ICI_Combo=88; ICI_Mono=86; Targeted=89,0,263,247,HARMONIZED
+IMvigor210,BLCA,open_direct,cBioPortal iAtlas (blca_iatlas_imvigor210_2017),347,59409,already_log_scale,99.79,ICI_Mono=347,347,0,298,HARMONIZED
+UC_GENOME_BLCA,BLCA,open_direct,cBioPortal (blca_bcan_hcrn_2022),180,19134,zscore_provided,99.03,ICI_Mono=125; Non_ICI=55,0,0,94,HARMONIZED
+TCGA_KIRC,ccRCC,open_direct,cBioPortal PanCanAtlas (kirc_tcga_pan_can_atlas_2018),510,20511,log2(expr+1),96.54,TCGA_Baseline=510,510,508,0,HARMONIZED
+TCGA_BLCA,BLCA,open_direct,cBioPortal PanCanAtlas (blca_tcga_pan_can_atlas_2018),407,20511,log2(expr+1),96.54,TCGA_Baseline=407,406,407,0,HARMONIZED
+ccrcc_dfci_2019,ccRCC,open_direct,cBioPortal (ccrcc_dfci_2019),0,0,NONE_WES_ONLY,0,N=35 WES only,35,35,35,EXCLUDED_NO_RNASEQ
+CheckMate025,ccRCC,open_supplement,"Nat Med 2020 ESM (Braun et al., 41591_2020_839_MOESM2_ESM.xlsx)",311,43891,normalized_log2_braun2020,97.16,ICI_Mono=181; Targeted=130,311,311,281,HARMONIZED
+JAVELIN101,ccRCC,open_supplement,"Nat Med 2020 ESM (Motzer et al., 41591_2020_1044_MOESM3_ESM.xlsx)",726,22953,log2_tpm_motzer2020,97.3,ICI_Combo=354; Targeted=372,0,726,0,HARMONIZED

@@ -1,0 +1,28 @@
+{
+  "title": "UroICIbench: A Standardized Benchmarking Framework and R Package for Evaluating Treatment-Specific Transcriptomic Signatures in Urological Cancers",
+  "upload_type": "software",
+  "description": "Endpoint-specific trial interactions and exact-size single-arm controls for the Codex manuscript revision.",
+  "license": "MIT",
+  "keywords": [
+    "bioinformatics",
+    "immunotherapy",
+    "benchmarking",
+    "renal cell carcinoma",
+    "bladder cancer",
+    "transcriptomic signatures",
+    "R package"
+  ],
+  "creators": [
+    {
+      "name": "UroICIbench Team"
+    }
+  ],
+  "version": "0.2.2",
+  "contributors": [
+    {
+      "name": "Chen, Qiang",
+      "type": "ContactPerson",
+      "orcid": "0009-0006-1386-2330"
+    }
+  ]
+}
