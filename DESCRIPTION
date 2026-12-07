@@ -1,6 +1,6 @@
 Package: UroICIbench
 Title: Standardized Benchmarking of Treatment-Specific Transcriptomic Signatures in Urological Cancers
-Version: 0.2.2
+Version: 0.2.3
 Authors@R: 
     c(person("UroICIbench", "Team", role = "aut"),
       person("Qiang", "Chen", email = "ndyfy09658@ncu.edu.cn", role = "cre",

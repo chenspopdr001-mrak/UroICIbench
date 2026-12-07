@@ -1,6 +1,6 @@
-# UroICIbench 0.2.2
+# UroICIbench 0.2.3
 
-Companion to the Codex revision of the UroICIbench manuscript. The 14 data tables are distributed with the package. The original 0.1.0 analysis has different endpoint and random-control definitions.
+Companion to the UroICIbench manuscript (`v2.7`). Version `0.2.3` updates `JAVELIN_Angio` in `S2` and all 14 bundled benchmark tables (`S1`–`S6C`) to the official 26-gene `S8_Renal101_Angio_signature` (`B9991003_rc3_Angiogenesis`, Motzer et al. *Nat Med* 2020) and adds the aggregate three-signature cross-trial replication & mismatch-decomposition archive in `signature_replication_v2/` (0/255 interactions meet global 5% FDR, min `q_global = 0.0591`; 19/153 single-arm random controls pass global 5% FDR). The original 0.1.0 analysis has different endpoint and random-control definitions.
 
 ~~~r
 library(UroICIbench)

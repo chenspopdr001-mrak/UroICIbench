@@ -1,0 +1,4 @@
+table_name	metric	legacy_val	erratum_val	note
+S3	global_BH_lt_0.05_total	19	19	IM150 10->10; JAV101 7->7; IMv210 2->2; non-JAVELIN_Angio pass/fail flips=0
+S5D	PFS_ssgsea_vs_singscore_rho	0.981538461538461	0.979185520361991	max_abs_diff across all 6 PFS pairs=0.007149
+S5D	OS_ssgsea_vs_singscore_rho	0.977781801082527	0.973256709444788	max_abs_diff across all 6 OS pairs=0.009186

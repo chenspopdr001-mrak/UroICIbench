@@ -1,0 +1,21 @@
+=== UroICIbench 3-Signature Replication v2 Started: 2026-12-07 17:09:40 CST ===
+V01: Reading JAVELIN official sheets directly (S8, S11, S13, S15, S16)...
+  S13 vs JAVELIN101.rds: same_genes=TRUE (22953), same_samples=TRUE (726), dup_genes_dropped=2, NA_cells=0, max_abs_diff=0.000e+00
+  Direct S13 -> S16 max_abs_diff: rc3_Angio=1.354e-14, MCDERMOTT_TEFF=1.266e-14, MCDERMOTT_ANGIO=2.309e-14
+Running legacy & erratum 51-signature ssGSEA across IM150, JAV101, CM025...
+V06: Recomputing S3 (153 exact-size random control tests) for legacy vs erratum...
+  S3 legacy  q_global<0.05: total=19 (IM150=10, JAV101=7, IMv210=2)
+  S3 erratum q_global<0.05: total=19 (IM150=10, JAV101=7, IMv210=2)
+  S3 non-JAVELIN_Angio pass/fail changes: 0; JAVELIN_Angio S3 p/q changes:
+          trial     C_leg     p_leg q_global_leg     C_err      p_err
+35  IMmotion150 0.5496875 0.2847153    0.4585415 0.5759375 0.08891109
+86   IMvigor210 0.5012230 0.9520480    0.9776063 0.5171223 0.37762238
+137  JAVELIN101 0.5085464 0.6943057    0.8047634 0.5155671 0.46553447
+    q_global_err
+35     0.2061121
+86     0.5571064
+137    0.6140239
+V06: Recomputing S5D (4-method rank correlations: ssGSEA, zscore, singscore, GSVA) for legacy vs erratum...
+  S5D ssGSEA vs singscore: PFS legacy=0.981538 -> erratum=0.979186; OS legacy=0.977782 -> erratum=0.973257
+
+=== v2 Completed successfully in 369.0 sec ===

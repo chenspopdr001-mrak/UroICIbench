@@ -1,0 +1,11 @@
+trial	step	arm	n_patients	n_events	n_censored	time_unit	endpoint	event_coding	data_cutoff	notes
+IMmotion150	1_raw_iAtlas	All_3_arms	263	164	99	months	PFS (IRF/iAtlas)	1:Progressed=1; 0:Not_Progressed=0	Not encoded in cBioPortal table (McDermott et al. Nat Med 2018 primary analysis)	1 row/patient; 263/263 complete RNA+PFS; matches McDermott et al. RNA-seq cohort
+IMmotion150	2_by_arm	Atezo+Bev (ICI_Combo)	88	58	30	months	PFS	1:Progressed=1; 0:Not_Progressed=0	Not encoded in cBioPortal table	Primary numerator arm
+IMmotion150	2_by_arm	Sunitinib (Targeted)	89	55	34	months	PFS	1:Progressed=1; 0:Not_Progressed=0	Not encoded in cBioPortal table	Primary reference arm
+IMmotion150	2_by_arm	Atezo_Mono (ICI_Mono)	86	51	35	months	PFS	1:Progressed=1; 0:Not_Progressed=0	Not encoded in cBioPortal table	Cutpoint ref & anchor only
+IMmotion150	3_primary_2arm_contrast	Atezo+Bev vs Sunitinib	177	113	64	months	PFS	1:Progressed=1; 0:Not_Progressed=0	Not encoded in cBioPortal table	Exact match to UroICIbench v0.2.2 S4A (n=177, events=113)
+JAVELIN101	1_raw_S11_ITT	All_randomized_S11	886	422	463	months	PFS_P (IRC)	CDISC: PFS_P_CNSR=0 event; 1 censored; 1 NA row	Not encoded in S11 (Motzer et al. Nat Med 2020 first interim PFS analysis)	441 Avelumab+Axitinib, 444 Sunitinib, 1 NA TRT01P/PFS (total 886)
+JAVELIN101	2_S11_intersect_S13_S16	All_2_arms_RNAseq	726	358	368	months	PFS_P (IRC)	PFS_P_CNSR=0 -> event=1; 1 -> censored=0	Not encoded in S11	Workbook S11∩S13∩S16 N=726 (354+372, 0 NA, 0 dup). Paper text states N=720 (350+370); no exclusion flag in S11 separates 6 patients, so all 726 retained; both denominators reported.
+JAVELIN101	3_by_arm_and_primary_contrast	Avelumab+Axitinib (ICI_Combo)	354	157	197	months	PFS_P (IRC)	PFS_P_CNSR=0 -> event=1; 1 -> censored=0	Not encoded in S11	Paper text N=350; workbook N=354
+JAVELIN101	3_by_arm_and_primary_contrast	Sunitinib (Targeted)	372	201	171	months	PFS_P (IRC)	PFS_P_CNSR=0 -> event=1; 1 -> censored=0	Not encoded in S11	Paper text N=370; workbook N=372
+JAVELIN101	3_by_arm_and_primary_contrast	Avelumab+Axitinib vs Sunitinib	726	358	368	months	PFS_P (IRC)	PFS_P_CNSR=0 -> event=1; 1 -> censored=0	Not encoded in S11	Exact match to UroICIbench v0.2.2 S4A (n=726, events=358)

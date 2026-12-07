@@ -6,3 +6,4 @@
 ^\.Rproj\.user$
 
 ^\.zenodo\.json$
+^signature_replication_v2$

@@ -1,0 +1,14 @@
+sheet	field	n_total	n_missing	n_duplicate	summary_value
+S11_full_886	ID_pre_match	886	0	0	Pre-match full S11_Clinical_data: 886 rows, 886 unique IDs, 0 NA, 0 duplicates
+S13_vs_RDS	expression_matrix	16663878	0	2	genes=22953, samples=726, identical_order=TRUE, max_abs_diff=0.000e+00
+S16_vs_S13	B9991003_rc3_Angiogenesis	726	0	0	r=1.000000000000, max_abs_diff=1.354e-14
+S16_vs_S13	MCDERMOTT_TEFF	726	0	0	r=1.000000000000, max_abs_diff=1.266e-14
+S16_vs_S13	MCDERMOTT_ANGIO	726	0	0	r=1.000000000000, max_abs_diff=2.309e-14
+S11_726	ID	726	0	0	726 unique IDs matched 1:1 with S13 and S16 (S11 full sheet has 886 rows, 0 dup IDs)
+S11_726	TRT01P	726	0		Avelumab+Axitinib=354; Sunitinib=372
+S11_726	PFS_P	726	0		min=0.0329, median=6.9322, max=23.6222 months, n_nonpos=0
+S11_726	PFS_P_CNSR	726	0		0(event)=358 [med=5.32m]; 1(censored)=368 [med=8.38m]
+S11_726	AGE	726	0		min=27, median=61, max=88 years
+S11_726	SEX	726	0		F=178; M=548
+S11_726	PDL1FL	726	0		N=210; Y=516
+S11_726	TCGA_cluster	726	3		m1=179; m2=143; m3=231; m4=155; Other=15; NA=3

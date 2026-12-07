@@ -1,0 +1,19 @@
+trial	signature_id	reference_population	n	score_A	score_B	decomposition_type	spearman_rho	pearson_r	median_split_agreement	median_split_discordance	n_reclassified
+IMmotion150	IMmotion_Teff	All_3_arms (N=263)	263	orig_source_logmean	orig_ssgsea (legacy_0.2.2)	algorithm_only (list identical)	0.974550969304692	0.956135177044591	0.946768060836502	0.0532319391634981	14
+IMmotion150	IMmotion_Teff	All_3_arms (N=263)	263	orig_source_logmean	orig_alt_zmean	formula_sensitivity (logmean vs zmean)	0.998453096840755	0.998956233231971	0.984790874524715	0.0152091254752852	4
+IMmotion150	IMmotion_Angio	All_3_arms (N=263)	263	orig_source_logmean	orig_ssgsea (legacy_0.2.2)	algorithm_only (list identical)	0.965976706079164	0.969712636451407	0.923954372623574	0.0760456273764258	20
+IMmotion150	IMmotion_Angio	All_3_arms (N=263)	263	orig_source_logmean	orig_alt_zmean	formula_sensitivity (logmean vs zmean)	0.993467385080597	0.995283979669585	0.954372623574145	0.0456273764258555	12
+IMmotion150	JAVELIN_Angio	All_3_arms (N=263)	263	orig_S8_source_zmean	legacy_S2_ssgsea (legacy_0.2.2)	total (gene_list + algorithm)	0.922115899657768	0.933594917710368	0.885931558935361	0.114068441064639	30
+IMmotion150	JAVELIN_Angio	All_3_arms (N=263)	263	orig_S8_source_zmean	orig_S8_ssgsea	algorithm_only (orig S8 list)	0.980798611019491	0.980240297766926	0.916349809885931	0.0836501901140685	22
+IMmotion150	JAVELIN_Angio	All_3_arms (N=263)	263	orig_S8_source_zmean	legacy_S2_zmean	gene_list_only (zmean formula)	0.955630595567611	0.961139558683778	0.901140684410646	0.0988593155893536	26
+IMmotion150	JAVELIN_Angio	All_3_arms (N=263)	263	orig_S8_ssgsea	legacy_S2_ssgsea (legacy_0.2.2)	gene_list_only (ssGSEA formula)	0.928948659966278	0.944435937713418	0.893536121673004	0.106463878326996	28
+IMmotion150	JAVELIN_Angio	All_3_arms (N=263)	263	orig_S8_source_zmean	orig_S8_alt_logmean	formula_sensitivity (zmean vs logmean)	0.99737719106134	0.998042343567873	0.984790874524715	0.0152091254752852	4
+JAVELIN101	IMmotion_Teff	All_2_arms (N=726)	726	orig_source_logmean	orig_ssgsea (legacy_0.2.2)	algorithm_only (list identical)	0.97214898870841	0.974759530054808	0.928374655647383	0.071625344352617	52
+JAVELIN101	IMmotion_Teff	All_2_arms (N=726)	726	orig_source_logmean	S16_MCDERMOTT_TEFF (zmean)	formula_sensitivity (logmean vs S16 zmean)	0.999176594831411	0.999265269671801	0.986225895316804	0.0137741046831956	10
+JAVELIN101	IMmotion_Angio	All_2_arms (N=726)	726	orig_source_logmean	orig_ssgsea (legacy_0.2.2)	algorithm_only (list identical)	0.949201010458445	0.956009536437625	0.900826446280992	0.0991735537190083	72
+JAVELIN101	IMmotion_Angio	All_2_arms (N=726)	726	orig_source_logmean	S16_MCDERMOTT_ANGIO (zmean)	formula_sensitivity (logmean vs S16 zmean)	0.99162524599306	0.992347379824587	0.958677685950413	0.0413223140495868	30
+JAVELIN101	JAVELIN_Angio	All_2_arms (N=726)	726	S16_rc3_Angio (orig_S8_zmean)	legacy_S2_ssgsea (legacy_0.2.2)	total (gene_list + algorithm)	0.935013811997681	0.934779396544511	0.898071625344353	0.101928374655647	74
+JAVELIN101	JAVELIN_Angio	All_2_arms (N=726)	726	S16_rc3_Angio (orig_S8_zmean)	orig_S8_ssgsea	algorithm_only (orig S8 list)	0.978934263358164	0.981398064435784	0.950413223140496	0.0495867768595041	36
+JAVELIN101	JAVELIN_Angio	All_2_arms (N=726)	726	S16_rc3_Angio (orig_S8_zmean)	legacy_S2_zmean	gene_list_only (zmean formula)	0.960034762252145	0.962647257226448	0.909090909090909	0.0909090909090909	66
+JAVELIN101	JAVELIN_Angio	All_2_arms (N=726)	726	orig_S8_ssgsea	legacy_S2_ssgsea (legacy_0.2.2)	gene_list_only (ssGSEA formula)	0.953943481156531	0.956256641189273	0.914600550964187	0.0853994490358127	62
+JAVELIN101	JAVELIN_Angio	All_2_arms (N=726)	726	S16_rc3_Angio (orig_S8_zmean)	orig_S8_alt_logmean	formula_sensitivity (zmean vs logmean)	0.999039467175647	0.999257899540278	0.991735537190083	0.00826446280991733	6
